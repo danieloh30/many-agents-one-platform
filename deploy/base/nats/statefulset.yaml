@@ -31,7 +31,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: nats
-          image: docker.io/library/nats:2.15.3-alpine
+          image: docker.io/library/nats:2.15.4-alpine
           imagePullPolicy: IfNotPresent
           command: ["nats-server", "--config", "/etc/nats/nats.conf"]
           ports:
