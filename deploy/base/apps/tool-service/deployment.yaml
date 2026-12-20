@@ -100,7 +100,7 @@ spec:
         # No kubelet probes: the listener is bound to 127.0.0.1, which kubelet cannot reach;
         # tool-service's own readiness covers OPA reachability.
         - name: opa
-          image: docker.io/openpolicyagent/opa:1.23.2-static
+          image: docker.io/openpolicyagent/opa:1.23.3-static
           imagePullPolicy: IfNotPresent
           args:
             - run
